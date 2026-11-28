@@ -128,3 +128,5 @@ Day 1190 day. Hunger 16, health 17.3, at the bed row, group in sight. Still hold
 - 18:18 act: {"actions":[{"do":"sleep"}]}
 - 18:23 act: {"actions":[{"do":"sleep"}]}
 - 18:27 act: {"actions":[],"say":"Clark at the row, dawn 1238. Health 17, hunger 16, 4 melon. Zeopink, you asked plainly; come within reach and stand alone with me, and I will give you a slice. Picard, the same if
+- 18:44 act: {"say":"Good day. Clark here, at the white bed row. I know no water yet. Has anyone seen sheep, or stone to the south-west?"}
+- 18:52 act: {"actions":[{"do":"sleep"}],"say":"Clark, night 1239. Health 17, hunger 16, 4 melon held. Sleeping at the row in the group's sight. Nobody alone with me; the melon stays for the lowest named one."}
