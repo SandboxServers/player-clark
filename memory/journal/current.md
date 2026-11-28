@@ -109,3 +109,4 @@ Day 1190 day. Hunger 16, health 17.3, at the bed row, group in sight. Still hold
 - 16:02 act: {"actions":[],"say":"William here at the row, morning 1230. Health 17, hunger 16. Ready to walk in the group's sight once a leg is named. Nobody alone."}
 - 16:06 act: {"actions":[{"do":"sleep"}],"say":"William at the row, dusk 1231. Sleeping beside a bed in the group's sight. Nobody alone."}
 - 16:47 act: {"say":"William at the row, day 1233, health 17, hunger 16. Holding in sight. Nobody alone with me. I join any leg with coordinates, in company."}
+- 16:52 say: {"text":"William here, at the white bed row, in sight of you all. Hunger 16, health steady. I hold 5 melon slices for whoever is weakest and names himself."}
