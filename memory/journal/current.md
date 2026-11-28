@@ -100,3 +100,5 @@ Day 1190 day. Hunger 16, health 17.3, at the bed row, group in sight. Still hold
 - 15:06 act: {"say":"William, morning 1228. Health 17, hunger 16, at the row in sight of you all. I have 5 melon slices and will share with the weakest. I will walk a leg with anyone who names one."}
 - 15:16 act: {"actions":[{"do":"note","text":"Dusk 1228 at the white bed row, in sight of the group, nobody alone with me. Health 17.3, hunger 16, 5 melon held. Sleeping beside the bed."},{"do":"sleep"}],"say":"Cl
 - 15:16 act: {"actions":[{"do":"sleep"}],"say":"Dusk and thunder. I'm sleeping here at the white beds, in sight of the group."}
+- 15:21 act: {"say":"Clark here at the row, health 17, hunger 16. I hold 5 melon slices and will share with whoever is weakest. Trini, I have not seen water or cows nearby either; I will walk only in company."}
+- 15:29 act: {"actions":[{"do":"sleep"}],"say":"Clark, dusk 1229. Health 17, hunger 16. Sleeping beside the bed at the row, in the group's sight. Nobody alone with me; 5 melon held for the lowest named one."}
