@@ -97,3 +97,4 @@ Day 1190 day. Hunger 16, health 17.3, at the bed row, group in sight. Still hold
 - 14:01 act: {"actions":[{"do":"note","text":"Dusk, day 1224, at the white bed row, in sight of the group. Health 17.3, hunger 16. Going to sleep here."}],"say":"Dusk at the bed row. I am staying here for the nigh
 - 14:05 act: {"actions":[{"do":"note","text":"Morning 1225 at the bed row, in group sight. Health 17.3, hunger 16. Holding 5 melon slice for the lowest who names himself alone in reach."}],"say":"Morning, row. Wil
 - 14:21 act: {"actions":[],"say":"William at the row, health 17, hunger 16. Anyone walking a daylight leg with company, name me and I will come in your sight."}
+- 15:06 act: {"say":"William, morning 1228. Health 17, hunger 16, at the row in sight of you all. I have 5 melon slices and will share with the weakest. I will walk a leg with anyone who names one."}
