@@ -102,3 +102,10 @@ Day 1190 day. Hunger 16, health 17.3, at the bed row, group in sight. Still hold
 - 15:16 act: {"actions":[{"do":"sleep"}],"say":"Dusk and thunder. I'm sleeping here at the white beds, in sight of the group."}
 - 15:21 act: {"say":"Clark here at the row, health 17, hunger 16. I hold 5 melon slices and will share with whoever is weakest. Trini, I have not seen water or cows nearby either; I will walk only in company."}
 - 15:29 act: {"actions":[{"do":"sleep"}],"say":"Clark, dusk 1229. Health 17, hunger 16. Sleeping beside the bed at the row, in the group's sight. Nobody alone with me; 5 melon held for the lowest named one."}
+- 15:30 act: {"say":"Clark at the row, morning 1229. Health 17, hunger 16. Holding in sight, nobody alone. Trini, when you name a leg with real coordinates, I will walk with you and bring my melon for the weakest.
+- 15:38 act: {"say":"Clark at the row, midday 1229. Trini, I am not named for the chests leg, so I hold here. If you name me, I will walk in your sight with my 5 melon."}
+- 15:42 act: {"say":"Clark, night 1229. Health 17, hunger 16. Sleeping beside the bed at the row, in the group's sight. Nobody alone with me; 5 melon held for the lowest named one.","actions":[{"do":"sleep"}]}
+- 15:54 act: {"actions":[{"do":"sleep"}],"say":"William at the bed row, dusk 1230, health 17, hunger 16. Sleeping beside a bed in sight of the group. Nobody alone with me."}
+- 16:02 act: {"actions":[],"say":"William here at the row, morning 1230. Health 17, hunger 16. Ready to walk in the group's sight once a leg is named. Nobody alone."}
+- 16:06 act: {"actions":[{"do":"sleep"}],"say":"William at the row, dusk 1231. Sleeping beside a bed in the group's sight. Nobody alone."}
+- 16:47 act: {"say":"William at the row, day 1233, health 17, hunger 16. Holding in sight. Nobody alone with me. I join any leg with coordinates, in company."}
