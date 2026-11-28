@@ -1,1 +1,5 @@
-Handoff, night 1240. At the white bed row (-947,73,-3047), in sight of Tommy, Zeopink, Bcrusher, Billy, Zeogreen. Health 17.3, hunger 16, 4 melon_slice, 1 stick, 1 dirt, wooden sword. No errand running. Nobody has named a leg yet; I said I would walk south-west for water and stone only in company. Rule: eat only at hunger 6 or below; give melon only to the lowest named person alone in reach. Next: morning, wait for a named leg, walk only in company.
+# Handoff, day 1241
+
+At the white bed row (-948,73,-3047), in sight of Tommy, Zeopink, Billy, Bcrusher, Zeogreen. Health 17.3, hunger 16, 4 melon_slice. Daylight. No errand running, no intent set. Nobody has named a leg yet; Billy also asked for water, cows or sheep with real coordinates.
+
+Rule: eat only at hunger 6 or below. Walk only in company. Next: wait for a named leg, then go with the group.
