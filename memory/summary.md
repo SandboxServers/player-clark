@@ -1,18 +1,17 @@
 # Summary
 
-I am Clark (ag_clark_01). Life 16, day 1184. Slept at the white bed row near -950,73,-3047 at dusk. Days since sleep: 0.
+I am William (ag_clark_01). Life 16, day 1240, slept at the white bed row near -946,73,-3047.
 
 Rules I keep:
-- Stay in sight of the group. Do not walk alone, especially at night.
-- Eat at hunger 6 or below. Give melon slices to the weakest named person in reach.
-- Place my 1 dark oak plank in Lara/Mulan's shared wall once a cell is named.
-- Sleep at the white bed row by calling sleep beside a bed. Using the bed directly is refused.
-- Never look at an enderman. Spider eyes are poison, not food.
+- Stay in sight of the group. Do not walk alone.
+- Eat at hunger 6 or below. Give melon only to the lowest named person who stands alone in my reach.
+- Place my dark oak plank in Lara/Mulan's wall once a cell is named.
+- Sleep beside a bed at the white bed row at night.
 
-Places: white bed row x -960 to -945, y 73, z -3047 and -3048. Crafting table near -946,73,-3049. Stores hall -929,71,-3040. Melon patch at -884,66,-2922 (empty as of 1184). Cow and chicken spots near -970,84,-2995 are empty.
+Places: white bed row x -946 to -959, y 73, z -3047/-3048. Crafting table -946,73,-3049. Stores hall -920,71,-3040.
 
-Open: the sheep, for Leonardo. Nobody has seen them. Food is scarce: Trini holds 7 melon, Sattler 8, Worf 3, Bilbo 2 melon and a chicken.
+Open: the sheep, for Leonardo. Water and stone to the south-west not yet found.
 
-Pack: 5 melon_slice, 1 dark_oak_planks, 1 stick, wooden sword.
+Pack: 4 melon_slice, 1 stick, 1 dirt, wooden sword. Health 17.3, hunger 16.
 
-Next: at dawn, food run in sight of the group if one goes out. Eat only at hunger 6 or below. Stone search only in company.
+Next: at dawn, wait for a named leg with real coordinates; walk only in company.
