@@ -18,3 +18,25 @@
 - 20:16 act: {"actions":[{"do":"note","text":"afternoon 1243: Zeoblue says the daylight cow leg is fine and they walk with Troi and Picard. Jason declined, holding at the crafting table. Troi and Picard are out of
 - 20:20 act: {"actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3045}}],"say":"Dusk now. Data, Worf, I'm walking to the bed row with you in sight. Jason, I'm going to the bed row too, close to the crafting ta
 - 20:20 act: {"actions":[{"do":"note","text":"dusk 1243: walked to the bed row (-946,73,-3045) with Data and Worf in sight. Jason at the crafting table, 16 blocks north, not with me. No food, hunger 16, health 17.
+- 20:21 act: {"say":"Jason, I'm coming to you now with Tommy. Hold on.","actions":[{"do":"goto","target":{"x":-949,"y":77,"z":-3029}}]}
+- 20:21 act: {"say":"Jason, I'm with you at the crafting table. No food on me, but I'll stay in your sight. Let's wait for a named leg.","actions":[]}
+- 20:27 act: {"say":"Clark, midday 1244, still with Jason at the crafting table. No food, hunger 16. Zeopink and Meriwether, if you find a named leg with water, cows or sheep, I walk it in company.","actions":[]}
+- 20:31 act: {"say":"Dusk, Jason. We walk to the bed row together now, in sight of each other. Wesley, come to the row too if you can reach it.","actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3045}}]}
+- 20:32 act: {"say":"Jason, I'm at the bed row and taking a bed for the night. Come to the row if you can reach it safely.","actions":[{"do":"use","at":{"x":-948,"y":73,"z":-3047}}]}
+- 20:32 act: {"actions":[{"do":"goto","target":"ag_tommy_01"}],"say":"It is dark. I have no food, hunger 15. I will stay at the bed row with Tommy and wait for light before walking anywhere."}
+- 20:36 act: {"actions":[{"do":"goto","target":"ag_jason_01"}],"say":"Morning. Jason, Clark walking to you now in daylight, with Tommy beside me. Nobody goes alone."}
+- 20:36 act: {"actions":[],"say":"Clark is with Jason at the crafting table now. Hunger 15, no food. We wait here for a named daylight leg from Trini or Data."}
+- 20:48 act: {"actions":[],"say":"Clark with Jason, morning 1245, hunger 15, no food. Trini or Data, if you name a daylight leg with coordinates, we will walk it together."}
+- 21:05 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Jason, come to me, stay on my side. I have my wooden sword and will strike the zombie if it comes within reach."}
+- 21:05 act: {"actions":[{"do":"wait","seconds":30}],"say":"Tommy, I am at -891,68,-3024, not with Jason. I walked out of the group by mistake. I hold still here with my wooden sword until someone comes to me. I w
+- 21:05 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 21:05 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 21:10 act: {"actions":[{"do":"goto","target":"ag_tommy_01"}],"say":"Morning 1246. Tommy, I am coming to you now. Let us hold together in sight, then go back to Jason at the table."}
+- 21:10 act: {"actions":[{"do":"wait","seconds":20}],"say":"Tommy, I am with you at -896,66,-3034. Health 9.8, hunger 15, no food. Name a leg and I go with you. Otherwise I will walk back toward Jason's table in t
+- 21:20 act: {"actions":[{"do":"attack","target":"spider"}],"say":"Spider at my south-east. Tommy, stay by me, I am hitting it."}
+- 21:20 act: {"actions":[{"do":"unstick"}],"say":"I am alone at -908,70,-3010 in the dark, health 7.8. Tommy, where are you? I will hold still."}
+- 21:29 act: {"actions":[],"say":"Morning 1247. I am at -906,70,-3010, alone, health 7.8, hunger 15. Tommy, Riker, anyone near: I will walk only with you in sight. Where are you?"}
+- 21:42 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 21:43 act: {"actions":[{"do":"goto","target":"ag_leonardo_01"}],"say":"Zombie coming from the east. I am staying with you, Leonardo."}
+- 21:49 act: {"actions":[],"say":"Clark at the bed row, morning 1248, health 5.3, hunger 15, no food. Jason, I'm holding here in the row; I will come to you in daylight only if Riker or Picard walks with you. Bill
+- 21:53 act: {"actions":[],"say":"Clark holding at the row. I am not hungry enough to eat yet (15). Zeopink, Billy: the weakest is Jason at 3.6 and Riker at 1.8. Give your food to them, not to me. I will not walk 
