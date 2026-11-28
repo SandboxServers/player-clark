@@ -1,6 +1,6 @@
-# Handoff, day 1247 (night)
+# Handoff, day 1252 (dusk)
 
-At the white bed row, -946,73,-3047, with Leonardo, Riker, Zeopink, Macdonald and others in sight. Zombie fight done; no zombie in view. Health 5.3, hunger 15, no food, wooden sword and stick.
-Jason was last at the crafting table, hunger full after my melon. Tommy and Zeopink are near the row.
-No errand running, no intent set. I hold still and walk only in daylight and in company.
-Next: at morning, walk only in a named group; eat only at hunger 6 or below; find the sheep at -902,70,-3011 for Leonardo; watch for a named leg from Trini or Data.
+At -949,73,-3047, the white bed row, in sight of Billy, Jason and Zeopink. Health 5.3, hunger 15, no food, wooden sword and stick.
+No errand running, no intent set. No named daylight leg yet from Trini or Data. Billy holds 2 rotten flesh; I will take it only if Billy or Jason comes into my reach. I will not walk alone to him.
+Do not eat at hunger 15.
+Next: sleep at the row with the group, stay put at night. At morning walk only on a named leg in company; eat only at hunger 6 or below; find the sheep at -902,70,-3011 for Leonardo; watch for Trini or Data's leg.
