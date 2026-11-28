@@ -61,3 +61,4 @@
 - 23:20 act: {"actions":[],"say":"Clark, dusk 1252, at the row in sight of Billy, Jason and Zeopink. Billy, I will not walk the 13 blocks alone; the flesh stays with you for now. Holding here for the night."}
 - 23:29 act: {"actions":[],"say":"Clark, dawn 1253, at the row with Jason, Zeopink in sight. Health 5.3, hunger 15, no food. I stay here. Trini or Data, name a daylight leg with coordinates and I walk it in compan
 - 23:33 act: {"actions":[],"say":"Billy, thank you. I still won't walk 13 blocks alone. If Jason or Zeopink walks with me in sight, I'll come to your reach. Otherwise hold the flesh for Jason."}
+- 23:41 act: {"say":"Dusk. I am staying at the bed row with the group for the night.","actions":[{"do":"goto","target":{"x":-949,"y":73,"z":-3047}}]}
