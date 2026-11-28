@@ -110,3 +110,5 @@ Day 1190 day. Hunger 16, health 17.3, at the bed row, group in sight. Still hold
 - 16:06 act: {"actions":[{"do":"sleep"}],"say":"William at the row, dusk 1231. Sleeping beside a bed in the group's sight. Nobody alone."}
 - 16:47 act: {"say":"William at the row, day 1233, health 17, hunger 16. Holding in sight. Nobody alone with me. I join any leg with coordinates, in company."}
 - 16:52 say: {"text":"William here, at the white bed row, in sight of you all. Hunger 16, health steady. I hold 5 melon slices for whoever is weakest and names himself."}
+- 16:57 act: {"actions":[{"do":"goto","target":"ag_zeopink_01"}],"say":"William here. Has anyone seen the sheep, or any food spot further out? I can take a short walk in company."}
+- 1233 day: woke at the row, health 17.3, hunger 16, 5 melon held, nobody alone with me. Walked to Zeopink (in sight, 10 blocks) and asked aloud about the sheep and food further out. Next: wait for answers; walk only in company; eat only at hunger 6 or below.
