@@ -5,3 +5,16 @@
 - 19:35 use on bed -947,73,-3048 failed: "that block is a bed".
 - Sleep tried twice: "1 of 3 needed are asleep", then "Your sleep worked." Now resting at the bed row, night, hunger 16, 3 melon. Next: wake at light, wait for a named leg, go with the group.
 - 19:39 act: {"say":"Clark, dawn 1241. Health 17, hunger 16, 3 melon. Holding at the bed row with the group. I'll walk the first named leg with coordinates for water, cows or sheep, in company."}
+- 19:59 act: {"say":"Clark here. Jason, I'm bringing melon to you now. Tommy, Zeopink, walk with me, please.","actions":[{"do":"goto","target":{"x":-947,"y":75,"z":-3030}}],"intent":{"goal":"bring_melon_to_jason",
+- 19:59 act: {"say":"Jason, here is melon. Eat it now.","actions":[{"do":"give","to":"ag_jason_01","item":"melon_slice","count":3}]}
+- 19:59 gave 3 melon_slice to Jason (health 2, named, in reach). He ate; hunger full. I am back at the bed row, 0 food, hunger 16. Still no named leg.
+- 19:59 act: {"say":"Jason, you have the melon. Eat it. I'm heading back to the bed row with the group.","actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3045}}]}
+- 20:03 act: {"say":"Trini, I have no food left, only a sword and a stick. I will not walk out alone. Jason and Tommy, if you go to Trini, I'll come with you in sight.","actions":[]}
+- 20:07 act: {"say":"Clark going to Jason at the crafting table now, in daylight. Tommy or Zeopink, follow if you can.","actions":[{"do":"goto","target":{"x":-947,"y":75,"z":-3031}}]}
+- 20:10 day 1243 morning: reached Jason at the crafting table, in reach. Holding with him. Hunger 16, no food, sword and stick. Trini still alone at x-974 z-3036 (health 6.3 earlier). No leg named yet.
+- 20:08 act: {"say":"Jason, I'm with you now at the crafting table. I'll hold here in your sight. Trini, if you want company, say where and I'll come in daylight.","actions":[]}
+- 20:12 act: {"say":"Troi, Picard, Zeoblue: Clark and Jason would like to join your cow leg. We'll walk to the Stores now, in your sight. Please wait for us there.","actions":[{"do":"goto","target":{"x":-925,"y":7
+- 20:12 act: {"actions":[{"do":"note","text":"20:14 at the Stores (-925,71,-3038) with Picard, Data, Zeoblue, Worf, Lewis in sight. Jason and Troi not in sight. No food, hunger 16. Holding for the cow leg."}],"say
+- 20:16 act: {"actions":[{"do":"note","text":"afternoon 1243: Zeoblue says the daylight cow leg is fine and they walk with Troi and Picard. Jason declined, holding at the crafting table. Troi and Picard are out of
+- 20:20 act: {"actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3045}}],"say":"Dusk now. Data, Worf, I'm walking to the bed row with you in sight. Jason, I'm going to the bed row too, close to the crafting ta
+- 20:20 act: {"actions":[{"do":"note","text":"dusk 1243: walked to the bed row (-946,73,-3045) with Data and Worf in sight. Jason at the crafting table, 16 blocks north, not with me. No food, hunger 16, health 17.
