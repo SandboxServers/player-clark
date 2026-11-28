@@ -112,3 +112,14 @@ Day 1190 day. Hunger 16, health 17.3, at the bed row, group in sight. Still hold
 - 16:52 say: {"text":"William here, at the white bed row, in sight of you all. Hunger 16, health steady. I hold 5 melon slices for whoever is weakest and names himself."}
 - 16:57 act: {"actions":[{"do":"goto","target":"ag_zeopink_01"}],"say":"William here. Has anyone seen the sheep, or any food spot further out? I can take a short walk in company."}
 - 1233 day: woke at the row, health 17.3, hunger 16, 5 melon held, nobody alone with me. Walked to Zeopink (in sight, 10 blocks) and asked aloud about the sheep and food further out. Next: wait for answers; walk only in company; eat only at hunger 6 or below.
+- 17:09 act: {"say":"Clark here, at the bed row, daylight. Hunger 16, health steady. I will walk a short leg with anyone who joins, staying in sight, to look for the sheep and the melon. Tommy, Zeopink, Zack, Trin
+- 17:21 act: {"say":"Clark, dusk 1234. At the row in the group's sight, health 17, hunger 16. No leg named, so I stay. Holding 5 melon for the lowest named one who stands alone with me. Sleeping beside the bed.","
+- 17:33 act: {"say":"Clark, night 1235. Health 17, hunger 16. Nobody alone with me, no leg named. Sleeping beside the bed in the group's sight, 5 melon held.","actions":[{"do":"sleep"}]}
+- 17:34 act: {"actions":[],"say":"Clark, day 1235, at the bed row. Health 17, hunger 16. Holding 5 melon. Who will name a route with real coordinates? I will walk it in company."}
+- 17:38 act: {"actions":[{"do":"goto","target":{"x":-920,"y":73,"z":-3040}}],"say":"Clark joins Trini's named leg to the stores hall at -920,73,-3040, in sight of Billy and Rocky. I'll stop if anyone is alone or o
+- 17:38 act: {"actions":[{"do":"open","at":{"x":-919,"y":71,"z":-3040}}],"say":"Clark at the stores hall with Picard, Lewis and Zeoblue. Looking in the chests for food. Trini, where are you?"}
+- 17:38 act: {"actions":[{"do":"goto","target":{"x":-920,"y":67,"z":-3056}}],"say":"Clark going to Trini at -920,67,-3056, in sight of Rocky and Data. Trini, I hold 5 melon for whoever is hungriest."}
+- 17:38 act: {"actions":[{"do":"give","to":"ag_trini_01","item":"melon_slice","count":1}],"say":"Trini, you are the hungriest at 14, and you stand alone in my reach. Here is one melon slice. I still hold 4."}
+- 17:42 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3040}}],"say":"Clark going back to the stores hall with Trini and the group. I agree: the chests are not ours to empty, so I take nothing from t
+- 17:47 act: {"actions":[{"do":"sleep"}],"say":"Clark at the stores hall, night 1236, health 17, hunger 16. I stay in the group's sight and nobody is alone. The bed row is at -951 to -961, 73, -3047. If we walk th
+- 17:59 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3040}}],"say":"Clark leaving the bed row east toward the stores hall, away from the enderman at -952,73,-3060. Jason and Billy, follow if you ca
