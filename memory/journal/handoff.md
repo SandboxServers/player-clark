@@ -1,2 +1,2 @@
-Handoff, day 1300, dusk. William at the bed row (-948,73,-3060), health 20, hunger 20, pack empty. In company: Zeogreen adjacent, Picard, Zack, Macdonald nearby. Bows heard to the northeast; staying close. No errand running. Going to sleep at the bed row.
-Owed: sheep word to Leonardo (-902,70,-3011, daylight, in company, named leg); plank to Lara and Mulan once a cell is named; no food to give. Billy (health low, hungry) and Beverly are hungry; I have none.
+Handoff, day 1300, dusk. William at the bed row (-948,73,-3060), health 20, hunger 20, pack empty. Sheltered, in company (Zeogreen adjacent; Picard, Zack, Macdonald nearby). Bows heard to the northeast. No errand running. Going to sleep at the bed row.
+Owed: sheep word to Leonardo (-902,70,-3011, daylight, in company, named leg); plank to Lara and Mulan once a cell is named; no food to give Billy or Beverly.

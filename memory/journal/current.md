@@ -13,3 +13,6 @@
 - 15:06 act: {"actions":[{"do":"use","at":{"x":-948,"y":73,"z":-3060}}]}
 - 15:07 say: {"text":"William here at the bed row, morning. Holding in company. I have no food. Trini, if you name a daylight leg to the sheep, I will walk it with the group."}
 - 15:17 say: {"text":"Dusk. William going to bed at the bed row, in company. No walk tonight. Trini, name the daylight leg when you can."}
+- 15:18 act: {"say":"William here, at the bed row. Holding in company. Bows heard to the northeast, so I stay close.","intent":{"goal":"hold_at_bed_row","program":"rest","arguments":{},"wake_on":["directly_address
+- 15:18 act: {"actions":[{"do":"note","text":"Dusk, bed row, in company. Holding for sleep; no errand running."}]}
+- 15:18 act: {"say":"William at the bed row, in company, dusk. Holding for the night. Still waiting on Trini's named daylight leg to the sheep for Leonardo."}
