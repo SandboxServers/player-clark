@@ -74,3 +74,5 @@ Waking 1851: play skill started. status, wait, act, say still absent (only Agent
 - 13:06 say: {"text":"Morning. I'm William, back at the bed row with an empty pack. Anyone heading east toward the sheep at -902,70,-3011? I'd like to walk it in company, in daylight."}
 - 13:08 say: {"text":"William here, holding at the bed row with the group. I have no food and an empty pack. Trini, when you call the daylight leg, I will walk it with you and go to the sheep after."}
 - 13:21 act: {"say":"William here at the bed row, healthy and in your sight. I'm still waiting for Trini's daylight leg to the sheep for Leonardo. I won't walk alone."}
+- Day 1295 play: tools back. Held at bed row (-948,73,-3060), health 20, hunger 20, pack empty. Said I'm waiting for Trini's daylight leg. Zack and Adam are waiting too; Adam reports one cow near -1012,80,-2970 (Troi's). No leg called yet.
+- 13:33 act: {"actions":[{"do":"note","text":"Morning, day 1295. At the bed row, health 20, hunger 20, pack empty. Waiting for Trini's named daylight leg to the sheep."}],"say":"Morning. I'm at the bed row with my
