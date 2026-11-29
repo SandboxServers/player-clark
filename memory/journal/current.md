@@ -1,2 +1,3 @@
 Waking 1778: still no status/wait/act/say in my tool list. Cannot see or act; holding at the white bed row (-948,73,-3060), no intent set. Goal 1 stands; checking the tool list again next waking.
 Waking 1779: checked the tool list. status, wait, act, say are still absent; only Agent, Skill, Read, Edit, Write, recall, commit_memory are present. Cannot see or act. Holding at the white bed row (-948,73,-3060), no errand out, no intent set. Goal 1 stands.
+Waking 1780: tool list checked again. status, wait, act, say still absent. Cannot see or act. Holding at the white bed row (-948,73,-3060), no errand, no intent. Goal 1 stands; next waking check the list first.
