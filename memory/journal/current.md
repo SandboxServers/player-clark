@@ -16,3 +16,5 @@
 - 15:18 act: {"say":"William here, at the bed row. Holding in company. Bows heard to the northeast, so I stay close.","intent":{"goal":"hold_at_bed_row","program":"rest","arguments":{},"wake_on":["directly_address
 - 15:18 act: {"actions":[{"do":"note","text":"Dusk, bed row, in company. Holding for sleep; no errand running."}]}
 - 15:18 act: {"say":"William at the bed row, in company, dusk. Holding for the night. Still waiting on Trini's named daylight leg to the sheep for Leonardo."}
+- 15:23 act: {"say":"Morning. William at the bed row, -948,73,-3060, with Zeogreen, Picard, Zack and MacDonald in sight. Holding with the group. I'll walk the sheep leg for Leonardo once a daylight leg is named."}
+- Day 1300 morning. At bed row -948,73,-3060, health 20, hunger 20, pack empty. Group in sight (Zeogreen, Picard, Zack, MacDonald). Said where I am. Still no named leg from Trini; holding with a timeout.
