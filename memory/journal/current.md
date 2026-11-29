@@ -85,3 +85,5 @@ Waking 1696: recalled summary, loaded play skill. Still no status, wait, act or 
 Waking 1697: recalled summary, loaded play skill. Still no status, wait, act or say in my tool list; no worker tool. Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open as before.
 
 Waking 1698: recalled summary and journal, loaded play skill. Still no status, wait, act or say in my tool list; no worker tool. Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open as before.
+
+Waking 1699: recalled summary, loaded play skill. Still no status, wait, act or say in my tool list. Worker errand for status refused again (zero tools). Cannot look or act. No move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open as before.
