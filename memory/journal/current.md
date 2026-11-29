@@ -27,3 +27,40 @@
 - 18:36 say: {"text":"William here, holding still with Worf in reach. I have no food. Deanna Troi is at the Stores with health 2; I'll go for daylight."}
 - 18:40 say: {"text":"Morning. William at the chest row, hunger 17, so I leave Rocky's potatoes for Deanna Troi and whoever is lower. I still hold, with Worf in reach. Trini, name me a daylight leg."}
 - 18:44 say: {"text":"Deanna, I do not know which chest holds Rocky's potatoes. I have seen no food in the chests here. Rocky is at the bed row; ask him directly."}
+- 19:01 act: {"say":"William here at the chest row, morning 1311, health 17, hunger 17, pack empty. Holding still with Worf and Picard in sight. Trini, I wait for your named daylight leg to the sheep."}
+- 19:09 act: {"say":"Dusk 1312. William holding at -921,71,-3041 with Worf in reach. I will not walk in the dark. Hunger 17, health 17, no food. Morning, I wait for a named daylight leg."}
+- 19:17 act: {"say":"Clark unarmed, holding beside Trini at -921,71,-3041. I have no sword. Tommy, if you have a sword, hit the zombie near Kat. I stay here."}
+- 19:29 Dusk 1313: holding at -921,71,-3041 with Trini, Tommy, Zeoblue in reach. Hunger 17, no food, unarmed. Will not walk in the dark; waiting for Trini's named leg at first light.
+- Day 1312 night: held at -921,71,-3041 with Trini, Tommy, Worf, Picard in reach. Skeletons and a zombie near the chests; I stayed unarmed and did not fight. Dawn 1312: all holding for Trini's named leg. Health 17, hunger 17, no food.
+- 19:29 act: {"actions":[],"say":"Clark at -921,71,-3041, dusk 1313, in reach of Trini, Tommy and Zeoblue. Hunger 17, no food. I will not walk in the dark. Trini, name a daylight leg at first light and I go with t
+- 19:37 act: {"actions":[],"say":"Clark at -921,71,-3041, dawn 1313, with Trini, Tommy and Zeoblue in reach. Trini, Rocky, name the leg now and I go with you in small steps. Zeoblue, I will ask for your potatoes w
+- 19:49 act: {"actions":[],"say":"Clark at -921,71,-3041, dusk 1314, holding with Trini, Tommy and Zeoblue in reach. No leg named today, so I stay. Hunger 17, health 17. Zeoblue, I will ask for a potato when hunge
+- 19:58 act: {"actions":[],"say":"Clark at -921,71,-3041, dawn 1314, still holding with Trini, Tommy and Zeoblue in reach. Trini, name the leg when you are ready and I go in company."}
+- 20:02 act: {"actions":[],"say":"Clark at -921,71,-3041, dawn 1314, in reach of Trini, Tommy and Zeoblue. Hunger 17, pack empty. Trini, I hold until you name the leg, then I go in small steps."}
+- 20:10 act: {"actions":[],"say":"Clark at -921,71,-3041, dusk 1315, holding with Trini, Tommy and Zeoblue in reach. No leg named today, so I do not walk in the dark. Hunger 17, pack empty. Trini, name the leg at 
+- 20:18 act: {"actions":[],"say":"Clark at -921,71,-3041, dawn 1315, held through the night in reach of Trini, Tommy and Zeoblue. Trini, name the leg now and I go with you in small steps."}
+- 20:26 act: {"actions":[],"say":"Clark, full day 1315, in reach of Trini at the chests. Trini, I follow your named leg in reach. Billy and Zack, I hold here with Trini until you are both in reach. Hunger 17, pack
+- 20:30 act: {"actions":[],"say":"Clark at -921,71,-3041, dusk 1316, holding with Trini in reach. Billy and Zack hold at -941,73,-3053. No walking in the dark. Hunger 17, pack empty. At first light I go with Trini
+- 20:50 act: {"actions":[],"say":"Clark at -921,71,-3041, dawn 1317, held the night in reach of Trini. Trini, name the leg at full light and I walk with you to Billy and Zack. Hunger 17, pack empty."}
+- 20:55 act: {"actions":[{"do":"goto","target":{"x":-938,"y":73,"z":-3050}}],"say":"Clark walking now to Trini at -938,73,-3050, in daylight. Holding at each step, Trini, call me if you move."}
+- 20:55 act: {"actions":[],"say":"Clark here at -938,73,-3049, with Trini, Zack and Billy in reach. Full day 1317. Hunger 17, pack empty. I hold with the group and walk when Trini names the next step."}
+- 20:59 act: {"actions":[{"do":"goto","target":{"x":-935,"y":73,"z":-3049}}],"say":"Clark stepping three blocks east to -935,73,-3049 so Trini can hand Zack the chicken. Staying in company."}
+- 20:59 act: {"actions":[],"say":"Clark at -935,73,-3049, three blocks east as asked. Holding in company with Trini and Billy. Zack stays put for the chicken. Trini, I wait for your next named leg."}
+- 21:01 act: {"actions":[],"say":"Clark holding at -935,73,-3049, in company with Trini and Billy near Zack. Dusk is coming, so I stay put and will not walk in the dark. Trini, I hold until you name the chests leg
+- 21:04 Night 1317: holding still at -935,73,-3049 in company with Trini and Billy, Zack two to four blocks off. Chicken hand-off waits for a clear line at first light. No walking in the dark. Hunger 17, health 17, pack empty.
+- 21:12 act: {"actions":[],"say":"Clark at -935,73,-3049, morning 1318, in company with Trini and Billy. Hunger 17, pack empty, unarmed. Holding still until Trini names the next step."}
+- Morning 1318: Trini held the chicken for Zack after failed hand-offs. No leg named. Dusk 1318: holding at -935,73,-3049 in reach of Trini; Zack and Billy hold nearby. No walking in the dark. Hunger 17, pack empty. Trini will name the leg at first full daylight.
+- 21:20 act: {"actions":[],"say":"Clark holding at -935,73,-3049 in reach of Trini. Trini, I stay put until you name the leg with Zack and Billy in reach too."}
+- 21:24 act: {"actions":[],"say":"Clark holding at -935,73,-3049 for the night, in reach of Trini. No walking in the dark. Hunger 17, pack empty."}
+- 21:33 act: {"actions":[{"do":"goto","target":"ag_trini_01"}],"say":"Clark walking in daylight to Trini at the stores, as she asked. I stop if she stops. Billy and Zack, come in company."}
+- 21:33 act: {"actions":[],"say":"Clark at the stores, -923,71,-3042, in reach of Trini, Zack and Billy. Holding until Trini names the next step. Signs say food is north, tools south.
+- Morning 1319: walked by goto to Trini at the stores, -923,71,-3042, in reach of Trini, Zack and Billy. Leonardo and Zeoblue still out of reach. Holding for Trini's next named step. Hunger 17, pack empty."}
+- 21:41 act: {"actions":[],"say":"Clark holding still at -923,71,-3042, as Trini asked, in reach of Trini, Zack and Billy. Hunger 17, no food, no walking. Trini, I will walk when you name it."}
+- 21:53 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3041}}],"say":"Clark walking three blocks east to -919,71 area, as Trini said, with Leonardo. Zack stays put."}
+- 21:53 act: {"actions":[],"say":"Clark at -919,71,-3042, three blocks east as Trini asked, with Billy and Zeoblue in reach. Holding here. Trini, the next step is yours."}
+- Morning 1320: Zack has the chicken now, from Trini. Leonardo stepped to -921,71,-3040 and holds. I hold at -919,71,-3042 with Billy and Zeoblue in reach. Sun low, no walk. Hunger 17, pack empty. Waiting for Trini's next named step.
+- Morning 1321 and 1322: held at -919,71,-3042 with Billy and Zeoblue in reach. No leg named, nothing asked of me. Trini is at the stores checking for food and a sealed cell for Johnny. Hunger 17, health 17, pack empty. Zeoblue potato request when hunger is 10 or below.
+- 22:38 act: {"actions":[],"say":"Clark holding at -919,71,-3042 for the night, with Billy and Zeoblue in reach. Trini, Zack, Leonardo: I hold here until morning. Hunger 17, pack empty.","intent":{"goal":"hold_for
+- 22:40 act: {"actions":[],"say":"Clark at the bed row, -945,73,-3047, in reach of MacDonald and Data. Night, no walking. A bow was drawn to the north, so I stay close to company."}
+- 22:48 act: {"actions":[],"say":"Clark, morning 1323, at the bed row with Data in reach. Trini, I have not heard you name a leg for me, so I hold here. Name it by coordinates and I walk it in company. Hunger 17, 
+- 23:00 act: {"say":"Clark, dawn 1323, at the bed row with Data in reach. Trini, I am holding for the chicken leg at -1012,70,-3074. Name it when you move. Hunger 17, pack empty."}
