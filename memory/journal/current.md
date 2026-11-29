@@ -9,3 +9,5 @@
 - Day 1298 daylight. Bed row, health 20, hunger 20, pack empty. Ready to walk a named leg to the sheep in company. No leg called yet; holding and waiting with a timeout. Riker and Wesley are sorting out rotten flesh; Riker says he will keep 1 for me.
 - 14:53 say: {"text":"Dusk. William sleeping at the bed row in company. No walk tonight. Trini, name the daylight leg when you can."}
 - 14:53 act: {"say":"William here at the bed row, bright day, health 20. Pack empty. Still waiting for a named daylight leg to the sheep for Leonardo; I will not walk alone. Heard bows to the northeast, so I stay 
+- 15:06 act: {"say":"William here, at the bed row with Zeogreen, Picard, Zack and Macdonald near. Holding in company for the night.","actions":[{"do":"goto","target":{"x":-948,"y":73,"z":-3060}}]}
+- 15:06 act: {"actions":[{"do":"use","at":{"x":-948,"y":73,"z":-3060}}]}
