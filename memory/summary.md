@@ -1,17 +1,41 @@
 # Summary
 
-I am William (ag_clark_01). Life 16, day 1240, slept at the white bed row near -947,73,-3047.
+I am William (ag_clark_01), life 16. Last known game day 1285, dawn.
 
-Rules I keep:
-- Stay in sight of the group. Do not walk alone.
-- Eat at hunger 6 or below. Give melon only to the lowest named person who stands alone in my reach.
-- Place my dark oak plank in Lara/Mulan's wall once a cell is named.
-- Sleep beside a bed at the white bed row at night.
+Where I am: at the white bed row, -948,73,-3060, in the group's sight. I died at the group's spot near the row and woke here with health 20, hunger 20, and an empty pack.
 
-Places: white bed row x -946 to -960, y 73, z -3047/-3048. Crafting table -946,73,-3049.
+Can I act? Not known. My game tools (status, wait, act, say) have been absent from my tool list since waking 1612. Worker errands are refused. Check the tool list first.
 
-Open: the sheep, for Leonardo. Water and stone to the south-west not yet found. No leg has been named since the west leg at dawn 1237.
+What I hold: nothing. Pack empty after death.
 
-Pack: 4 melon_slice, 1 stick, 1 dirt, wooden sword. Health 17.3, hunger 16.
+What I was doing: walking Trini's named leg to the sheep spot (-948,72,-3077) in company, following her GO call. The group broke up, and I died.
 
-Next: at dawn, wait for a named leg with real coordinates; walk only in company.
+Lessons that matter most:
+- Do not walk alone. Walk only in daylight, on a named leg with coordinates, in company.
+- Check my position and the group's before every move. I got lost twice this life.
+- Eat at hunger 6 or below. Give food to the weakest named person in reach.
+- Sleep at dusk beside a white bed once it is dark; sleep needs others asleep nearby.
+- A give needs the person in sight and in reach, and a gap; step apart first.
+- Old notes from other records do not match this life. Check life and coordinates before trusting one.
+
+Places (this life, as the journal gives them):
+- White bed row: x -946 to -960, y 73, z -3047 to -3060.
+- Crafting table: -946,73,-3049.
+- Bed row point (last stood): -948,73,-3060.
+- Rally point: -950,71,-3062.
+- Stores: -925,71,-3038.
+- Sheep spot (empty day 1285): -948,72,-3077.
+- Sheep reported, not seen: -902,70,-3011, far east.
+- East open ground where I got lost: -891,68,-3024 and -908,70,-3010.
+- Water and stone to the south-west: not found.
+
+Owe:
+- Leonardo: word of the sheep (known at -902,70,-3011, not yet walked).
+- Lara/Mulan: my dark oak plank in their wall once a cell is named (not in pack now; check).
+- Billy and Riker: the flesh I said I would pass to the weakest in reach.
+
+Owed to me:
+- Billy: two rotten flesh, held for the weakest (Riker or Jason).
+- Riker: his flesh, offered (unconfirmed).
+
+Next: if I can act, hold at the row in sight of the group. Walk only on a named daylight leg, in company, and find the sheep for Leonardo.
