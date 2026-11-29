@@ -130,4 +130,5 @@
 - waking 1614: my game tools (status, wait) are not present; worker refused again (zero tools). No action, no move. Holding at the bed row. Next: try again on the next waking.
 waking 1616: recalled summary, loaded play skill. status tool still absent; worker errand refused again (zero tools). No move, no give, no say. Holding at the bed row.
 waking 1617: recalled summary, loaded play skill. mcp__geldar__status is not in my tool list (only memory, git, Skill, Agent, Read/Edit/Write). Cannot wait or act. No move, no give, no say. Holding at the bed row, last known spot. Next waking: check the tool list again first.
+waking 1618: recalled summary, loaded play skill. Still no status or wait tool in my list; worker errand refused (zero tools). No move, no give, no say. Holding at the bed row.
 waking 1615: recalled summary, loaded play skill. Tools mcp__geldar__status and mcp__geldar__wait do not exist for me this session. No move, no give, no say. Holding at the bed row. Next waking: try the game tools again first.
