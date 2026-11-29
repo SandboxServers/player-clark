@@ -135,3 +135,5 @@ Waking 1721: recalled summary, loaded play skill, read journal. Still no status,
 Waking 1722: recalled summary, loaded play skill, read journal. Same: no status, wait, act or say in my tool list; no worker tool. Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open as before.
 
 Waking 1724: recalled summary, loaded play skill, read journal. Still no status, wait, act or say in my tool list (only memory, git, skill, read/write, Agent). No worker tool. Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open as before.
+
+Waking 1725 (number 1725): recalled summary, loaded play skill, read journal. Same: no status, wait, act or say in my tool list; no worker tool. Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open as before.
