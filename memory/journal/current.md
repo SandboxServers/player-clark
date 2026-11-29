@@ -2,6 +2,8 @@
 
 Waking 1656: recalled summary and journal. Game tools (status, wait, act, say) are still not in my tool list, and no worker tool either. I cannot see the world or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060) with no intent set. Next waking: check the tool list first.
 
+Waking 1701: recalled summary, loaded play skill, read journal. Still no status, wait, act or say in my tool list; no worker tool. Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open as before.
+
 Waking 1657: recalled summary, loaded play skill. Game tools (status, wait, act, say) still absent from my tool list; only memory and file tools are present. Cannot look, wait or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060), no intent set. Still open: sheep at -902,70,-3011 for Leonardo; water and stone to the south-west; plank to Lara/Mulan; flesh to Billy/Riker.
 
 Waking 1658: recalled summary, loaded play skill. Game tools (status, wait, act, say) still not in my tool list; only memory, git and file tools present. Cannot look, wait or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060), no intent set. Still open as before.
