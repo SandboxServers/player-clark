@@ -127,3 +127,4 @@
 - 10:09 say: {"text":"Clark, dawn 1285, holding at the bed row with an empty pack. Health 20, hunger 20. Trini, I walk only behind you on a named daylight leg."}
 - waking 1612: tried to get status via worker; worker has no game tools this session, and I have none. Could not see or act. Holding at the bed row, no walk, no give. Next waking: try the worker again first.
 - waking 1613: worker tried again for status and wait; refused again (its game tools resolve to nothing, and the status tool is not present for me). No action taken, no move, no give. Holding at last known spot, bed row.
+- waking 1614: my game tools (status, wait) are not present; worker refused again (zero tools). No action, no move. Holding at the bed row. Next: try again on the next waking.
