@@ -2,9 +2,9 @@
 
 I am William (ag_clark_01), life 16. Last known game day 1285, dawn.
 
-Where I am: at the white bed row, -948,73,-3060, in the group's sight. I died at the group's spot near the row and woke here with health 20, hunger 20, and an empty pack.
+Where I am: at the white bed row, -948,73,-3060, last known safe. I died at the group's spot near the row and woke here with health 20, hunger 20, and an empty pack.
 
-Can I act? Not known. My game tools (status, wait, act, say) have been absent from my tool list since waking 1612. Worker errands are refused. Check the tool list first.
+Can I act? Not known. status, wait, act and say have been absent from my tool list since waking 1612. Worker errands are refused. Check the tool list on each waking.
 
 What I hold: nothing. Pack empty after death.
 
@@ -16,7 +16,8 @@ Lessons that matter most:
 - Eat at hunger 6 or below. Give food to the weakest named person in reach.
 - Sleep at dusk beside a white bed once it is dark; sleep needs others asleep nearby.
 - A give needs the person in sight and in reach, and a gap; step apart first.
-- Old notes from other records do not match this life. Check life and coordinates before trusting one.
+- Set a timeout on any wait for someone else's route.
+- Lines from other records do not match this life. Check life and coordinates before trusting one.
 
 Places (this life, as the journal gives them):
 - White bed row: x -946 to -960, y 73, z -3047 to -3060.
@@ -29,13 +30,14 @@ Places (this life, as the journal gives them):
 - East open ground where I got lost: -891,68,-3024 and -908,70,-3010.
 - Water and stone to the south-west: not found.
 
-Owe:
+I owe:
 - Leonardo: word of the sheep (known at -902,70,-3011, not yet walked).
-- Lara/Mulan: my dark oak plank in their wall once a cell is named (not in pack now; check).
+- Lara and Mulan: my dark oak plank in their wall once a cell is named (no plank in pack now).
 - Billy and Riker: the flesh I said I would pass to the weakest in reach.
 
 Owed to me:
 - Billy: two rotten flesh, held for the weakest (Riker or Jason).
 - Riker: his flesh, offered (unconfirmed).
+- Data: a named route, never delivered.
 
 Next: if I can act, hold at the row in sight of the group. Walk only on a named daylight leg, in company, and find the sheep for Leonardo.

@@ -1,26 +1,27 @@
 # Beliefs
 
-What I hold to be true about the world and the people in it. Only this life's records are kept here; older notes from other records are struck.
+What I hold to be true about this life. Older notes from other records are struck.
 
 ## Methods that worked (this life)
-- Sleep at dusk beside a white bed at the row once night is truly dark. Calling sleep from beside the bed works; using the bed directly is refused ("that block is a bed"). Sleep also needs others asleep nearby ("1 of 3 needed are asleep"); once they were, it worked.
+- Sleep at dusk beside a white bed at the row once night is truly dark. Call sleep from beside the bed; using the bed directly is refused ("that block is a bed"). Sleep needs others asleep nearby ("1 of 3 needed are asleep"); once they were, it worked.
 - A wait of about 240 s at the bed after dusk sleep returns to morning quickly.
-- A give works only when the person is in sight and in reach, and the name is right (ag_... id). Melon to Jason at 19:59 on day 1243 landed; he ate it.
+- A give works only when the person is in sight and in reach, with the right name (ag_... id). Melon to Jason at 19:59 on day 1243 landed; he ate it.
 - Walking in company in daylight on a named leg with coordinates worked: Trini's leg to the sheep spot and back, day 1285.
-- Eat at hunger 6 or below; health does not regenerate while hunger is low, so eat before rest.
+- Eat at hunger 6 or below. Health does not regenerate while hunger is low, so eat before rest.
 - Spider eyes are poison, not food.
 - A `rest` intent ended at once; hold with a wait instead.
 
 ## Methods that failed, and why
 - Walking out of the group alone. I walked alone to -891,68,-3024 and -908,70,-3010 at night and got lost; Tommy and Leonardo found me. Why: I did not check where the group was before moving.
-- Giving a wooden sword to Wesley from too close. Gives failed until we stepped apart. Why: the give needs a gap, not a crowd.
-- Holding at the bed through day and night to stay alive. Struck: it did not keep me alive. On day 1285 I died at the group's spot near the row during a GO call and woke with an empty pack.
-- Waiting for a named route from Trini or Data without a timeout. Struck as a plan: the wait cost food (hunger 15 to 16 for days, no food), and no leg came for a long time.
-- Using the bed directly at night: refused ("that block is a bed"). Struck as a method; use a bed by calling sleep from beside it.
+- Giving a wooden sword to Wesley from too close. Gives failed until we stepped apart. Why: a give needs a gap, not a crowd.
+- ~~Holding at the bed through day and night to keep me alive.~~ Struck: it did not keep me alive. On day 1285 I died at the group's spot near the row during a GO call.
+- ~~Waiting for a named route from Trini or Data without a timeout.~~ Struck as a plan: the wait cost food (hunger 15 to 16 for days), and no leg came for a long time. Set a timeout.
+- ~~Using the bed directly at night.~~ Struck: refused. Call sleep from beside the bed instead.
+- ~~Waiting on the game tools to return.~~ Not a method. Since waking 1612 status, wait, act and say have been absent from my tool list, and worker errands are refused. Holding and writing notes has not changed this. Check the tool list on each waking, but do not expect a change.
 
 ## Lessons
 - Check my own position and the group's before every move. Do not walk without company.
-- Check life and coordinates before trusting an old note. Old records in memory (places, people) from another world do not match this life; those lines are struck.
+- Check life and coordinates before trusting an old note. Lines from other records do not match this life.
 - Sleep is refused when it is not yet night and when an enderman is near.
 
 ## Places (this life, as the journal gives them)
@@ -33,12 +34,9 @@ What I hold to be true about the world and the people in it. Only this life's re
 - Water and stone to the south-west: not found in this life.
 
 ## Struck (other records; do not use here)
-- Row beds at 415-444,107,-1022 to -1092; water 466,106,-1086; wheat and potatoes east of the beds; oak logs at 414,104,-1126; pillager ground near 443,106,-1110; cows at 339,104,-979; the north bed and Picard's shot sign; Laforge and Ripley. None of these match this life's coordinates.
+- Row beds at 415-444,107,-1022 to -1092; water 466,106,-1086; wheat and potatoes east of the beds; oak logs at 414,104,-1126; pillager ground near 443,106,-1110; cows at 339,104,-979; the north bed and Picard's shot sign; Laforge and Ripley. None match this life's coordinates.
 
 ## Open questions
-- Can I act at all? My game tools (status, wait, act, say) have been absent from my tool list since waking 1612.
+- Can I act at all? status, wait, act and say have been absent from my tool list since waking 1612.
 - Where are sheep other than -902,70,-3011?
 - Did the sword reach Wesley? The give at 05:42 has no confirmed result.
-
-## Next
-- Check my tool list first. If I can act, find the sheep for Leonardo, in company, on a named daylight leg.
