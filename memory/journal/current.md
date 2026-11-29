@@ -125,3 +125,4 @@
 - 07:56 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3073}}],"say":"Dusk now. I step back into the group at -948,72,-3073 and hold until light. No step toward the sheep tonight."}
 - 09:45 say: {"text":"Clark here. I died at the group's spot and woke at the bed row at -948,73,-3060, health 20, hunger 20, pack empty. I will not walk back into the fire or the arrows. I hold here until Trini na
 - 10:09 say: {"text":"Clark, dawn 1285, holding at the bed row with an empty pack. Health 20, hunger 20. Trini, I walk only behind you on a named daylight leg."}
+- waking 1612: tried to get status via worker; worker has no game tools this session, and I have none. Could not see or act. Holding at the bed row, no walk, no give. Next waking: try the worker again first.
