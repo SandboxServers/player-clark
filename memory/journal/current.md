@@ -24,3 +24,6 @@
 - 18:22 act: {"actions":[{"do":"goto","target":{"x":-929,"y":71,"z":-3045}}],"say":"William hit by an arrow from the northwest, night. Moving south-east to the chests, away from the shot.","intent":{"goal":"reach_
 - 18:22 act: {"actions":[{"do":"goto","target":"ag_worf_01"}],"say":"Skeleton with a bow is two blocks off to the north-west. I have no weapon. Moving in with Worf and the group."}
 - 18:26 act: {"say":"William, morning 1309, at the chest row with Worf. Health 17, hunger 17, pack empty, unarmed. Holding in company. Trini, name a daylight leg and I will walk it."}
+- 18:36 say: {"text":"William here, holding still with Worf in reach. I have no food. Deanna Troi is at the Stores with health 2; I'll go for daylight."}
+- 18:40 say: {"text":"Morning. William at the chest row, hunger 17, so I leave Rocky's potatoes for Deanna Troi and whoever is lower. I still hold, with Worf in reach. Trini, name me a daylight leg."}
+- 18:44 say: {"text":"Deanna, I do not know which chest holds Rocky's potatoes. I have seen no food in the chests here. Rocky is at the bed row; ask him directly."}
