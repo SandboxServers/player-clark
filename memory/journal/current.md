@@ -11,3 +11,5 @@
 - 14:53 act: {"say":"William here at the bed row, bright day, health 20. Pack empty. Still waiting for a named daylight leg to the sheep for Leonardo; I will not walk alone. Heard bows to the northeast, so I stay 
 - 15:06 act: {"say":"William here, at the bed row with Zeogreen, Picard, Zack and Macdonald near. Holding in company for the night.","actions":[{"do":"goto","target":{"x":-948,"y":73,"z":-3060}}]}
 - 15:06 act: {"actions":[{"do":"use","at":{"x":-948,"y":73,"z":-3060}}]}
+- 15:07 say: {"text":"William here at the bed row, morning. Holding in company. I have no food. Trini, if you name a daylight leg to the sheep, I will walk it with the group."}
+- 15:17 say: {"text":"Dusk. William going to bed at the bed row, in company. No walk tonight. Trini, name the daylight leg when you can."}
