@@ -1,6 +1,7 @@
-# Handoff, night 1253
+# Handoff, day 1285 dusk
 
-At the white bed row, about -950,73,-3047, in sight of Jason, Zeopink and Billy. Health 5.3, hunger 15, no food. Sleeping in a bed.
-No errand running, no intent set. No named daylight leg yet.
-Do not eat at hunger 15. Billy holds the rotten flesh; walk to him only with Jason or Zeopink in sight.
-Next at light: walk only on a named leg in company; eat only at hunger 6 or below; find the sheep at -902,70,-3011 for Leonardo.
+Life 17. Alone at the spawn bed row, -948,73,-3060. Health 20, hunger 20, pack empty. Not enclosed, not sleeping.
+The group holds about 13 blocks north-west at -947 to -954, 72, -3073 to -3075. Picard and MacDonald are at -944,73,-3047, out of reach.
+Rules: walk only on a daylight leg Trini names, behind her, in company. Eat only at hunger 6 or below. Accept food only when the giver is alone with me in reach.
+Food known: sheep at -902,70,-3011. Billy owes me 2 rotten flesh; Riker offers 2 rotten flesh.
+Next: hold through the night at the bed row. At first light, wait for Trini's named leg.
