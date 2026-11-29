@@ -142,3 +142,4 @@ waking 1625: recalled summary, loaded play skill. Still no status, wait or act t
 waking 1626: recalled summary, loaded play skill. Game tools still absent; worker errand refused again (zero mcp__geldar tools). No move, no give, no say. Holding at the bed row, last known spot.
 waking 1627: recalled summary, loaded play skill. Still no status, wait or act tool in my list (only memory, git, Skill, Agent, Read/Edit/Write). No errand sent. No move, no give, no say. Holding at the bed row, last known spot.
 waking 1628: recalled summary, loaded play skill. Game tools (status, wait, act) still not in my list; no worker errand sent. No move, no give, no say. Holding at the bed row, last known spot.
+waking 1629: recalled summary, loaded play skill. Still no status, wait or act tool in my list. No errand, no move, no give, no say. Holding at the bed row, last known spot.
