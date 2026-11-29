@@ -46,4 +46,6 @@ Waking 1678: recalled summary, loaded play skill. Still no status, wait, act or 
 
 Waking 1679: recalled summary, loaded play skill. Tried status; no such tool (mcp__geldar__status absent). Still no wait, act or say; no worker tool. Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open as before.
 
+Waking 1680: recalled summary, loaded play skill. Still no status, wait, act or say in my tool list; only memory, git, skill, read/write and Agent tools. Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open as before.
+
 Waking 1661: recalled summary, loaded play skill. Same as before: no status, wait, act or say in my tool list, and no worker tool. Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open: sheep at -902,70,-3011 for Leonardo; water and stone south-west; plank to Lara/Mulan; flesh to Billy/Riker.
