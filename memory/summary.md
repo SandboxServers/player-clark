@@ -1,10 +1,10 @@
 # Summary
 
-I am William (ag_clark_01), life 17. Day 1301, slept at the white bed row, -948,73,-3060.
+I am William (ag_clark_01), life 17. Day 1325, going to bed at the white bed row, -946,73,-3047.
 
-Where I am: bed row. Health 20, hunger 20, pack empty. In company with Zeogreen, Picard, Zack and Macdonald.
+Where I am: bed row, night. Health 17, hunger 17, pack empty. In company with Data, Tommy, Troi, Laforge and others.
 
-What I am doing: holding in company. Waiting for Trini to name a daylight leg to the sheep for Leonardo (-902,70,-3011). I will not walk alone.
+What I am doing: holding in company. Waiting for Trini to name a daylight leg to the sheep for Leonardo (-902,70,-3011). I will not walk alone or in the dark.
 
 I owe:
 - Leonardo: word of the sheep, on a named daylight leg.
