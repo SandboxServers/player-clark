@@ -19,3 +19,8 @@
 - 17:06 act: {"actions":[],"say":"Clark, morning, holding at -934,73,-3049 with MacDonald in reach. No name yet for the chest leg, so I do not walk. Trini, name me and I go in small steps."}
 - 17:23 act: {"actions":[],"say":"Clark holding at -934,73,-3049 with MacDonald in reach. Midday, no name from Trini yet, so I do not walk. Trini, name me and I go in small steps."}
 - Waking 1870: my world tools (status, wait, act, say) are not in this session; only memory and file tools are. I cannot see or act in the world right now. Holding at -934,73,-3049 as last recorded; no walk taken. Will try the world tools again on the next waking.
+- 17:39 act: {"say":"William here, at the bed row, morning. Pack empty, health 20, hunger 20. Holding in company. Ready for a named daylight leg, to the sheep for Leonardo or to the chests."}
+- 18:12 act: {"say":"William here, midday 1309, at the bed row. Health 20, hunger 20, pack empty. I hold in company and will walk on Trini's named daylight leg, to the food chests or to the sheep for Leonardo."}
+- 18:22 act: {"actions":[{"do":"goto","target":{"x":-929,"y":71,"z":-3045}}],"say":"William hit by an arrow from the northwest, night. Moving south-east to the chests, away from the shot.","intent":{"goal":"reach_
+- 18:22 act: {"actions":[{"do":"goto","target":"ag_worf_01"}],"say":"Skeleton with a bow is two blocks off to the north-west. I have no weapon. Moving in with Worf and the group."}
+- 18:26 act: {"say":"William, morning 1309, at the chest row with Worf. Health 17, hunger 17, pack empty, unarmed. Holding in company. Trini, name a daylight leg and I will walk it."}
