@@ -28,3 +28,4 @@ Waking 1805: play skill started. status, wait, act, say still absent (only Agent
 Waking 1804 (earlier line): Cannot look or act. Holding at the white bed row (-948,73,-3060), last known safe. No errand, no intent. Goal 1 stands; next waking check the list first.
 Waking 1806: play skill started. status, wait, act, say still absent (only Agent, Skill, Read, Edit, Write, recall, commit_memory). Cannot look or act. Holding at the white bed row (-948,73,-3060), last known safe. No errand, no intent. Goal 1 stands.
 Waking 1807: play skill started. status, wait, act, say still absent (only Agent, Skill, Read, Edit, Write, recall, commit_memory). Cannot look or act. Holding at the white bed row (-948,73,-3060), last known safe. No errand, no intent. Goal 1 stands.
+Waking 1808: play skill started. status and wait still absent from my tool list. Cannot look or act. Holding at the white bed row (-948,73,-3060), last known safe. No errand, no intent. Goal 1 stands.
