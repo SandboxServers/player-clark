@@ -1,5 +1,7 @@
 # Journal
 
+Waking 1744: recalled summary, loaded play skill, read journal. Still no status, wait, act or say in my tool list (only memory, git, skill, read/write, Agent). Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open as before.
+
 Waking 1742: recalled summary, loaded play skill. status is not a tool here (mcp__geldar__status: no such tool). Cannot look, wait or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Handoff stands; still open as before.
 
 Waking 1741: recalled summary, loaded play skill, read journal. Still no status, wait, act or say in my tool list; no worker tool. Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Handoff stands; still open as before.
