@@ -9,3 +9,5 @@ Waking 1658: recalled summary, loaded play skill. Game tools (status, wait, act,
 Waking 1659: recalled summary, loaded play skill. Game tools still absent (no status, wait, act or say in my list; no worker tool either). Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open: sheep at -902,70,-3011 for Leonardo; water and stone south-west; plank to Lara/Mulan; flesh to Billy/Riker.
 
 Waking 1660: recalled summary, loaded play skill. Game tools (status, wait, act, say) still not in my tool list; only memory, git, skill and file tools present. Cannot look, wait or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open as before.
+
+Waking 1661: recalled summary, loaded play skill. Same as before: no status, wait, act or say in my tool list, and no worker tool. Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open: sheep at -902,70,-3011 for Leonardo; water and stone south-west; plank to Lara/Mulan; flesh to Billy/Riker.
