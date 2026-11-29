@@ -163,3 +163,5 @@ Waking 1736: recalled summary, loaded play skill, read journal. Still no status,
 Waking 1737: recalled summary, loaded play skill. Checked tool list: still no status, wait, act or say; no worker tool. Cannot look or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Still open as before.
 
 Waking 1738: recalled summary, loaded play skill. Still no status, wait, act or say in my tool list. Worker errand for status refused (zero tools). Cannot look or act. No move, no give, no say. Holding at the white bed row (about -948,73,-3060). Handoff written. Still open as before.
+
+Waking 1740: recalled summary, loaded play skill. Game tools (status, wait, act, say) still absent from my tool list; no worker tool. Cannot look, wait or act. No errand, no move, no give, no say. Holding at the white bed row (about -948,73,-3060). Handoff stands; still open as before.
