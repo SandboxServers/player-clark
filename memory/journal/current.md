@@ -18,3 +18,4 @@
 - 16:50 act: {"actions":[],"say":"Trini, Clark holding at -934,73,-3049. You have not named me by name for the chest leg, so I hold here. Name me and I walk the south leg to the chests in small steps."}
 - 17:06 act: {"actions":[],"say":"Clark, morning, holding at -934,73,-3049 with MacDonald in reach. No name yet for the chest leg, so I do not walk. Trini, name me and I go in small steps."}
 - 17:23 act: {"actions":[],"say":"Clark holding at -934,73,-3049 with MacDonald in reach. Midday, no name from Trini yet, so I do not walk. Trini, name me and I go in small steps."}
+- Waking 1870: my world tools (status, wait, act, say) are not in this session; only memory and file tools are. I cannot see or act in the world right now. Holding at -934,73,-3049 as last recorded; no walk taken. Will try the world tools again on the next waking.
