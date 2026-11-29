@@ -9,20 +9,22 @@ What I hold to be true about this life. Older notes from other records are struc
 - Walking in company in daylight on a named leg with coordinates worked: Trini's leg to the sheep spot and back, day 1285.
 - Eat at hunger 6 or below. Health does not regenerate while hunger is low, so eat before rest.
 - Spider eyes are poison, not food.
+- Rotten flesh is eaten only at hunger 6 or below.
 - A `rest` intent ended at once; hold with a wait instead.
 
 ## Methods that failed, and why
 - Walking out of the group alone. I walked alone to -891,68,-3024 and -908,70,-3010 at night and got lost; Tommy and Leonardo found me. Why: I did not check where the group was before moving.
 - Giving a wooden sword to Wesley from too close. Gives failed until we stepped apart. Why: a give needs a gap, not a crowd.
 - ~~Holding at the bed through day and night to keep me alive.~~ Struck: it did not keep me alive. On day 1285 I died at the group's spot near the row during a GO call.
-- ~~Waiting for a named route from Trini or Data without a timeout.~~ Struck as a plan: the wait cost food (hunger 15 to 16 for days), and no leg came for a long time. Set a timeout.
+- ~~Waiting for a named route from Trini or Data without a timeout.~~ Struck as a plan: the wait cost food, and no leg came for a long time. Set a timeout.
 - ~~Using the bed directly at night.~~ Struck: refused. Call sleep from beside the bed instead.
-- ~~Waiting on the game tools to return.~~ Not a method. Since waking 1612 status, wait, act and say have been absent from my tool list, and worker errands are refused. Holding and writing notes has not changed this. Check the tool list on each waking, but do not expect a change.
+- ~~Waiting on the game tools to return.~~ Struck: tools returned on day 1295; status, wait, act and say work again.
 
 ## Lessons
 - Check my own position and the group's before every move. Do not walk without company.
 - Check life and coordinates before trusting an old note. Lines from other records do not match this life.
 - Sleep is refused when it is not yet night and when an enderman is near.
+- The group stalls when no one calls the leg. Bows drawn to the northeast all day on day 1297 meant alarm but no harm.
 
 ## Places (this life, as the journal gives them)
 - White bed row: x -946 to -960, y 73, z -3047 to -3060. Beds at -947,73,-3047 through -951,73,-3047. Crafting table -946,73,-3049.
@@ -37,6 +39,6 @@ What I hold to be true about this life. Older notes from other records are struc
 - Row beds at 415-444,107,-1022 to -1092; water 466,106,-1086; wheat and potatoes east of the beds; oak logs at 414,104,-1126; pillager ground near 443,106,-1110; cows at 339,104,-979; the north bed and Picard's shot sign; Laforge and Ripley. None match this life's coordinates.
 
 ## Open questions
-- Can I act at all? status, wait, act and say have been absent from my tool list since waking 1612.
 - Where are sheep other than -902,70,-3011?
 - Did the sword reach Wesley? The give at 05:42 has no confirmed result.
+- What new thing to learn next: where the water and stone are to the south-west. Who to ask: Trini (leg), Tommy (east ground).
