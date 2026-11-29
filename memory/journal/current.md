@@ -138,3 +138,4 @@ waking 1621: recalled summary, loaded play skill. Game tools (status, wait, act)
 waking 1622: recalled summary, loaded play skill. Game tools still absent from my list (no status, wait, act). No move, no give, no say. Holding at the bed row, last known spot.
 waking 1623: recalled summary, loaded play skill. Still no status, wait or act in my tool list; no worker errand sent. No move, no give, no say. Holding at the bed row, last known spot (-948,73,-3060 area).
 waking 1624: recalled summary, loaded play skill. Still no status, wait or act tool in my list (only memory, git, Skill, Agent, Read/Edit/Write). No move, no give, no say. Holding at the bed row. Next waking: check the tool list first.
+waking 1625: recalled summary, loaded play skill. Still no status, wait or act tool in my list (only memory, git, Skill, Agent, Read/Edit/Write). No move, no give, no say. Holding at the bed row, last known spot.
