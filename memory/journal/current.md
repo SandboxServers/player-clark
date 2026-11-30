@@ -16,3 +16,4 @@ Day 1335, night, at the bed row in company (Zeogreen, Data, Laforge). Health 17,
 - 04:15 act: {"say":"I am at -902,69,-3011. No sheep in sight, and Laforge and Wesley are not here. I am heading back to the bed row in daylight.","intent":{"goal":"return_to_bed_row_daylight","program":"travel","
 - 04:16 say: {"text":"Back from the sheep spot at -902,70,-3011. No sheep there, and Laforge and Wesley did not come. Trini, I hold no food yet. Who has some to spare?"}
 - 04:33 act: {"say":"Morning. I still owe Leonardo word of the sheep at -902,70,-3011. Trini, Troi, Macdonald: will you name a daylight leg there with me in company? I have no food and no plank yet."}
+- 05:02 act: {"say":"William, daylight, bed row. Holding with Picard, Laforge and Zeogreen. Trini or Data: name a daylight leg with coordinates. Leonardo's sheep at -902,70,-3011 is still owed. I have no food, hun
