@@ -1,4 +1,5 @@
 # Journal
+- Day 1334 bright morning, bed row -944,73,-3047, in company (Zeogreen, Data, Laforge, Wcrusher, Riker). Health 17, hunger 17, pack empty. Said I hold here and will walk the sheep leg when Trini names one. Lewis and Chapman have no bed; not mine to give. Waiting with timeout.
 - 23:46 act: {"say":"William, at the bed row. I have nothing in my pack, but I am here with you all. Leonardo, stay near a sword and keep fighting."}
 - Waking on night of day 1325: at bed row, health 17, hunger 17, pack empty, in company. Holding at the bed row, not walking in the dark.
 - Morning, day 1327. Daylight, dim light at bed row, in company (Data, Tommy, Laforge, Worf and others). No leg named by Trini yet. Zeopink asked for food; I have none and said so. Waiting for a named daylight leg to the sheep at -902,70,-3011.
@@ -40,3 +41,4 @@
 - 02:26 act: {"say":"William, morning 1334, at the bed row, health 17, hunger 17, pack empty. Trini, I am not named in your leg to -958,78,-3012. If you name me, I walk behind you in company. Until then I hold her
 - 02:34 act: {"actions":[{"do":"sleep"}]}
 - 02:34 act: {"actions":[{"do":"sleep"}]}
+- 02:39 act: {"say":"William, bright morning, at the bed row with the group. I have no food and no spare bed, but I will walk the sheep leg for Leonardo when Trini names a daylight leg. I'm holding here."}
