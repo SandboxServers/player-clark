@@ -7,3 +7,4 @@
 - 08:16 act: {"actions":[{"do":"note","text":"Day 1351 dawn at bed row, hunger 16, pack empty. Holding in company. Waiting on a named daylight leg."}],"say":"Morning, all. William here, still at the bed row, pack 
 - 08:20 act: {"actions":[{"do":"note","text":"Trini scouted SW: no water, a bow drawn north, came back to the row. I stay at the row in company."}]}
 - 08:24 say: {"text":"William, at the bed row for the night, in company. Pack empty, hunger 16. Holding until a daylight leg is named."}
+- 08:25 act: {"say":"Morning. Clark here, still holding at the bed row. Trini, Data: when you name a daylight leg with coordinates, I will walk behind you. Leonardo's sheep are at -902,70,-3011."}
