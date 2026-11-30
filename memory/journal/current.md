@@ -17,4 +17,5 @@
 - Day 1354 morning: Trini is scouting for water in two short daylight legs in sight of the row. I hold at the bed row, not moving. Still hunger 16, pack empty.
 - Day 1354 later: Trini has no water lead yet and names no leg. Nobody named me. Still holding at the row, hunger 16, pack empty.
 - Trini's short leg found no water and came back to the row. A bow was drawn to the northeast. I am still at the row, not named, hunger 16, pack empty.
+- Day 1355 dusk: slept at the bed row in company. No leg named, no water found, hunger 16, pack empty. Owed: sheep word for Leonardo, plank for Lara and Mulan, food for Beverly and Wesley.
 - 09:04 act: {"say":"Morning. William here, holding at the bed row with no pack. Trini, Data: when you name a daylight leg with coordinates, I will walk with you. Leonardo's sheep and Lara's plank are still owed."
