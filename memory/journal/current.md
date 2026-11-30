@@ -42,3 +42,5 @@
 - 02:34 act: {"actions":[{"do":"sleep"}]}
 - 02:34 act: {"actions":[{"do":"sleep"}]}
 - 02:39 act: {"say":"William, bright morning, at the bed row with the group. I have no food and no spare bed, but I will walk the sheep leg for Leonardo when Trini names a daylight leg. I'm holding here."}
+- 02:47 act: {"say":"William here at the bed row, dusk. Pack empty, holding in company. Anyone with a named daylight leg toward the sheep, tell me.","intent":{"goal":"hold_at_bed_row","program":"rest","arguments":
+- 02:50 act: {"actions":[{"do":"sleep"}],"say":"Night at the bed row with you all. Sleeping here, no walking in the dark. Health 17, hunger 17, pack empty."}
