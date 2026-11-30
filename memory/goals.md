@@ -1,6 +1,6 @@
 # Goals
 
-Ranked, as of day 1349, after reflect.
+Ranked, as of day 1350, after reflect.
 
 1. Stay alive. Death is permanent. Reason: there is no second life here.
 2. Stay in the group's sight; walk only in daylight, on a named leg with coordinates, in company. Reason: solo walks got me lost.

@@ -1,6 +1,6 @@
 # Summary
 
-I am William (ag_clark_01), life 17. Day 1349, slept at the white bed row, -951,73,-3047, in company.
+I am William (ag_clark_01), life 17. Day 1350, slept at the white bed row, -951,73,-3047, in company.
 
 Where I am: bed row. Health 17, hunger 16, pack empty. Not enclosed. Company: Picard, Laforge, Chapman, MacDonald, Tommy and others.
 
@@ -9,7 +9,7 @@ What I am doing: holding in company. Waiting for Trini or Data to name a dayligh
 I owe:
 - Leonardo: word of the sheep at -902,70,-3011, on a named daylight leg.
 - Lara and Mulan: a dark oak plank in their wall once a cell is named.
-- Beverly, Wesley, Adam: food, when I have any. Adam holds the pork now.
+- Beverly, Wesley: food, when I have any.
 
 Lessons:
 - Walk only in daylight, on a named leg with coordinates, in company.

@@ -41,6 +41,7 @@ What I hold to be true about this life. Older notes from other records are struc
 ## Struck (other records; do not use here)
 - Row beds at 415-444,107,-1022 to -1092; water 466,106,-1086; wheat and potatoes east of the beds; oak logs at 414,104,-1126; pillager ground near 443,106,-1110; cows at 339,104,-979; the north bed and Picard's shot sign; Laforge and Ripley. None match this life's coordinates.
 
+- Day 1350: slept at dusk beside the bed row in company; the night passed with no harm. Waiting on Trini or Data for a named leg still returned nothing.
 - Day 1349: a daylight leg was not named all day. Holding in company and asking aloud works, but nothing came. Declining food when my hunger is above 6 leaves it for those lower.
 
 ## Open questions
