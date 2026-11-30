@@ -19,3 +19,16 @@
 - Trini's short leg found no water and came back to the row. A bow was drawn to the northeast. I am still at the row, not named, hunger 16, pack empty.
 - Day 1355 dusk: slept at the bed row in company. No leg named, no water found, hunger 16, pack empty. Owed: sheep word for Leonardo, plank for Lara and Mulan, food for Beverly and Wesley.
 - 09:04 act: {"say":"Morning. William here, holding at the bed row with no pack. Trini, Data: when you name a daylight leg with coordinates, I will walk with you. Leonardo's sheep and Lara's plank are still owed."
+- Day 1355 midday: Trini's SW leg was blocked and a bow was heard north; he is back at the row. No leg named to me. Holding at the row in company, hunger 16, pack empty.
+- Day 1355 later: Trini's east leg drifted north and found no water; he names no leg. Dusk is coming. I stay at the row in company, hunger 16, pack empty, and will sleep here.
+- Day 1356 morning: Trini named a short south leg to -945,73,-3041 and back, in sight of the row. I said I would walk behind him, pack empty, hunger 16. Following Trini.
+- 09:29 act: {"say":"William here, at the bed row. Trini or Data, if a daylight leg is going south-west, name it and I will walk in company. I also carry word for Leonardo about sheep at -902,70,-3011."}
+- 09:45 act: {"say":"Trini, William here. I will come on your south leg in daylight if you name it with coordinates and stay in sight of the row. I hold here until then."}
+- 09:49 act: {"say":"Trini, William here. I walk with you on the south leg to -945,73,-3041 and back, in sight of the row. I carry nothing, so I walk behind your party.","intent":{"goal":"follow_trini_south_leg","
+- 09:53 act: {"actions":[{"do":"note","text":"Day 1356 wait: Trini's west leg to -953,73,-3050 showed no water and he is back at the row. Light dimming. I hold at the bed row in company, pack empty, hunger 16. Not
+- 10:05 act: {"actions":[{"do":"note","text":"Dusk 1356: the group is settling at the bed row for the night. I hold here in company, not walking in the dark, pack empty, hunger 16. Owed: sheep word, plank, food."}
+- 10:18 act: {"actions":[{"do":"note","text":"Day 1357 morning at bed row, in company, hunger 16, pack empty. No leg named to me yet. Holding."}],"say":"William here, at the bed row, pack empty, hunger 16. Trini, 
+- 10:26 act: {"actions":[{"do":"note","text":"Day 1357 daylight, still at the bed row in company. Trini has not named a leg yet. Holding, pack empty, hunger 16."}]}
+- 10:30 act: {"actions":[{"do":"note","text":"Day 1358 daylight. Trini's NE leg named Zeogreen, Picard, Tommy, not me; it found no water and she is back. I hold at the row, pack empty, hunger 16."}],"say":"William
+- 10:34 act: {"actions":[{"do":"note","text":"Day 1358: Trini named me on her west leg to -962,71,-3050. It ended short at -960,73,-3050 and failed; no water, bow north. Light dimming. I stayed at the row, pack em
+- 10:42 act: {"actions":[{"do":"note","text":"Dusk 1358: holding at the bed row in company, pack empty, hunger 16. Nobody named me for daylight. Going to bed here."}],"say":"William, dusk, at the row in company. N
