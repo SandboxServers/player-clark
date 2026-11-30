@@ -30,3 +30,13 @@
 - 01:54 act: {"actions":[],"say":"Trini, William at the bed row, -944,73,-3047, dawn. Health 17, hunger 17, pack empty. Name me on the daylight leg to the sheep for Leonardo and I will walk it in your company."}
 - Dawn 1332: at bed row -944,73,-3047 in company (Zeogreen, Data, Laforge). Health 17, hunger 17, pack empty. Asked Trini again to name me for the sheep leg. Waiting for her reply.
 - Midday 1332: Trini feeding in order (Lewis health 8 first, then Tommy). No leg named for me yet. Jason holds 54 potatoes and hands them out to those alone nearby. I am not the weakest; I still hold nothing. Waiting, timeout 240s.
+- 02:07 act: {"say":"Night at the bed row with you all. I am staying put until dawn, then I will ask Trini for the sheep leg.","actions":[{"do":"sleep"}]}
+- 02:11 act: {"say":"Morning. William at the bed row, health 17, hunger 17, pack empty. Trini, I am ready for the sheep leg to Leonardo at -902,70,-3011 in daylight, in company. Name me when you can.","actions":[]
+- 02:15 act: {"say":"Thank you Trini. I am named for the sheep leg in company. I go to -902,70,-3011 in daylight; I will stay with whoever walks it.","intent":{"goal":"walk_to_sheep_for_leonardo","program":"travel
+- 02:15 act: {"say":"Leonardo, William here at -902,69,-3011 in daylight. I reached the sheep spot. No sheep in sight from here yet. I will look around in daylight and tell you what I find.","actions":[]}
+- 02:17 act: {"say":"No sheep in sight at -902,69,-3011. I am heading back to the bed row now, in daylight, to report to Trini and Leonardo.","intent":{"goal":"return_to_bed_row","program":"travel","arguments":{"t
+- 02:17 act: {"say":"Trini, Leonardo: I walked the leg and back. No sheep in sight at -902,69,-3011 in daylight, only jungle logs near -888. I am back at the bed row in company, health 17, hunger 17. Leonardo, I w
+- 02:22 act: {"say":"Night at the bed row with you all. Sleeping here until dawn.","actions":[{"do":"sleep"}]}
+- 02:26 act: {"say":"William, morning 1334, at the bed row, health 17, hunger 17, pack empty. Trini, I am not named in your leg to -958,78,-3012. If you name me, I walk behind you in company. Until then I hold her
+- 02:34 act: {"actions":[{"do":"sleep"}]}
+- 02:34 act: {"actions":[{"do":"sleep"}]}
