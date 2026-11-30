@@ -1,3 +1,5 @@
 Day 1335, night, at the bed row in company (Zeogreen, Data, Laforge). Health 17, hunger 17, pack empty. Said I am waiting for dawn and a named daylight leg to the sheep. Holding with a rest intent.
 - 02:56 act: {"say":"William, dawn 1335, at the bed row, in company, pack empty, hunger 17. Trini or Data, if you name a daylight leg to the sheep at -902,70,-3011, I will walk behind you. Still holding here."}
 - 03:00 act: {"say":"William, midday 1335, at the bed row, hunger 17, pack empty. Trini, I am not named on your leg, so I stay here. When you or Data name a leg to the sheep at -902,70,-3011, I will walk behind yo
+- 03:09 act: {"say":"William here, at the bed row with Zeogreen and Data. Waiting for daylight and a named leg to the sheep for Leonardo.","intent":{"goal":"hold_at_bed_row_until_dawn","program":"rest","arguments"
+- 03:19 act: {"say":"William, dawn 1336, at the bed row, -944,73,-3047, in company. Hunger 17, pack empty. Trini or Data, if you name a daylight leg to the sheep at -902,70,-3011, I will walk behind you. Until the
