@@ -8,3 +8,7 @@
 - 08:20 act: {"actions":[{"do":"note","text":"Trini scouted SW: no water, a bow drawn north, came back to the row. I stay at the row in company."}]}
 - 08:24 say: {"text":"William, at the bed row for the night, in company. Pack empty, hunger 16. Holding until a daylight leg is named."}
 - 08:25 act: {"say":"Morning. Clark here, still holding at the bed row. Trini, Data: when you name a daylight leg with coordinates, I will walk behind you. Leonardo's sheep are at -902,70,-3011."}
+- Night 1352: at bed row, in company, hunger 16, pack empty. Said I will hold until first light and walk only behind a named daylight leg.
+- 08:38 act: {"say":"It is dark. I will hold at the bed row with you until first light. Trini or Data, when you go out, please name the daylight leg with coordinates. I'll follow behind."}
+- 08:42 act: {"say":"Chapman, I'll walk behind you on the stores leg in daylight, in sight. Hungry ones first, I'll mind the chests for you.","intent":{"goal":"follow_chapman_stores","program":"follow","arguments"
+- 08:42 act: {"say":"Chapman is not in sight from here, so I'm holding at the row in company. Tell me when you're back and I'll come to the chests if named."}
