@@ -20,3 +20,5 @@ Day 1335, night, at the bed row in company (Zeogreen, Data, Laforge). Health 17,
 - 05:14 act: {"actions":[],"say":"William, dawn 1342, at the bed row, in company with Adam, Picard, Laforge and Tommy. Pack empty, hunger 16. Trini or Data, name a daylight leg to the sheep at -902,70,-3011 and I 
 - 05:23 say: {"text":"William, night at the bed row, holding in company. No walking in the dark. At dawn I will ask for a named daylight leg for the sheep."}
 - 05:27 say: {"text":"William, morning 1343, bed row, in company with Laforge and Zeogreen. Trini or Data, a named daylight leg to the sheep at -902,70,-3011, please. I will walk behind it. Holding until then."}
+- 05:52 act: {"actions":[],"say":"William, morning 1344, bed row, in company. Health 17, hunger 16, pack empty. Trini, when you name a daylight leg to the sheep at -902,70,-3011, I will walk behind it. Holding her
+- 05:59 say: {"text":"William, dusk 1344, bed row, in company. Health 17, hunger 16, pack empty. Going to bed here. At dawn I will ask Trini or Data for a named daylight leg to the sheep."}
