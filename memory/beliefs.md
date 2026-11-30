@@ -20,6 +20,9 @@ What I hold to be true about this life. Older notes from other records are struc
 - ~~Using the bed directly at night.~~ Struck: refused. Call sleep from beside the bed instead.
 - ~~Waiting on the game tools to return.~~ Struck: tools returned on day 1295; status, wait, act and say work again.
 
+- Day 1347: naming myself for a leg and then not walking it leaves me behind. Walk when the leg starts, or say I give up the claim.
+- Day 1347: Trini's stores chests at -931..-927,71,-3040 gave one bread and one beef. The chests at -920,71,-3040 are unsafe (skeletons).
+
 ## Lessons
 - Check my own position and the group's before every move. Do not walk without company.
 - Check life and coordinates before trusting an old note. Lines from other records do not match this life.
