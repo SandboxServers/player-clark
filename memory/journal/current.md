@@ -12,3 +12,4 @@
 - 08:38 act: {"say":"It is dark. I will hold at the bed row with you until first light. Trini or Data, when you go out, please name the daylight leg with coordinates. I'll follow behind."}
 - 08:42 act: {"say":"Chapman, I'll walk behind you on the stores leg in daylight, in sight. Hungry ones first, I'll mind the chests for you.","intent":{"goal":"follow_chapman_stores","program":"follow","arguments"
 - 08:42 act: {"say":"Chapman is not in sight from here, so I'm holding at the row in company. Tell me when you're back and I'll come to the chests if named."}
+- 08:51 act: {"say":"Morning. William here, no food yet. Trini, Data: is a daylight leg going out? I can walk with the group if I'm named one with coordinates."}
