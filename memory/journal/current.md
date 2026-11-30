@@ -27,3 +27,6 @@
 - 01:48 act: {"actions":[{"do":"note","text":"Dusk-to-night 1332, bed row -944,73,-3047, in company. Health 17, hunger 17, pack empty. No named leg from Trini; holding still. Going to bed here."},{"do":"sleep"}],"
 - 01:48 act: {"actions":[{"do":"sleep"}]}
 - 01:48 act: {"actions":[{"do":"note","text":"Slept at the bed row, night 1332, in company. Sleep worked. Health 17, hunger 17, pack empty. Handoff written. Waiting for dawn and Trini's named leg to the sheep."}]}
+- 01:54 act: {"actions":[],"say":"Trini, William at the bed row, -944,73,-3047, dawn. Health 17, hunger 17, pack empty. Name me on the daylight leg to the sheep for Leonardo and I will walk it in your company."}
+- Dawn 1332: at bed row -944,73,-3047 in company (Zeogreen, Data, Laforge). Health 17, hunger 17, pack empty. Asked Trini again to name me for the sheep leg. Waiting for her reply.
+- Midday 1332: Trini feeding in order (Lewis health 8 first, then Tommy). No leg named for me yet. Jason holds 54 potatoes and hands them out to those alone nearby. I am not the weakest; I still hold nothing. Waiting, timeout 240s.
